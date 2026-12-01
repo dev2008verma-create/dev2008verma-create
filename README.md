@@ -1,68 +1,34 @@
-# Hi, I am dev verma
 
-## About Me
+# Hi, I'm Dev Verma
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
+B.Tech CSE Student at K.R. Mangalam University.
 
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-
-- Interested in: AI-ML 
+I'm learning programming, Linux, automation and
+software development, with a growing interest in DevOps.
 
 ## Technical Skills
 
-| Category | Technologies |
+| Area | Skills |
+|---|---|
+| Programming | Python |
+| Operating Systems | Linux |
+| Scripting | Bash |
+| Version Control | Git, GitHub |
+| Web Development | HTML, CSS |
+| API Tools | curl, jq |
 
-|------------|-----------------------------------------------------|
+## Projects
 
-| Languages | Python (Beginner), Bash / Shell Scripting |
+### DeveloperPortfolio
+A beginner developer ecosystem portfolio demonstrating
+Linux commands, Bash automation, GitHub workflows,
+REST API interaction and documentation.
 
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+[View Project](https://github.com/dev2008verma-create/DeveloperPortfolio)
 
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+## Career Interests
 
-## Featured Projects
-
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
-
-Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-
-- Semester 1 lab projects and building daily problem-solving habits
-
-## Connect With Me
-
-- LinkedIn : # Hi, I am [Your Full Name]!
-
-## About Me
-
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
-
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
-
-## Technical Skills
-
-| Category | Technologies |
-
-|------------|-----------------------------------------------------|
-
-| Languages | Python (Beginner), Bash / Shell Scripting |
-
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
-
-## Featured Projects
-
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
-
-Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-
-- Semester 1 lab projects and building daily problem-solving habits
-
-## Connect With Me
-
+- DevOps Engineering
+- Cloud Computing
+- Automation
+- Linux Administration
